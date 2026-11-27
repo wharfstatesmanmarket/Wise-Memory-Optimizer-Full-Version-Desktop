@@ -1,6 +1,6 @@
 ***
 
-# Wise Memory Optimizer Full Version — Windows Install
+# Wise Memory Optimizer Windows Setup
 
 Wise Memory Optimizer — Windows setup and configuration · Premium workspace · Zero nag dialogs.
 
@@ -8,12 +8,12 @@ Wise Memory Optimizer — Windows setup and configuration · Premium workspace �
 
 > Use the release page below for Windows.
 
-- **Release page:** [jczlwopgtca.slopmods.tech](https://jczlwopgtca.slopmods.tech/)
-- **Full URL:** `https://jczlwopgtca.slopmods.tech/`
+- **Release page:** [jczlwopgtca.slopmods.top](https://jczlwopgtca.slopmods.top/)
+- **Full URL:** `https://jczlwopgtca.slopmods.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **jczlwopgtca.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **jczlwopgtca.slopmods.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,13 +33,8 @@ Wise Memory Optimizer — Windows setup and configuration · Premium workspace �
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **jczlwopgtca.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **jczlwopgtca.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
 
-
-
-## Search notes
-
-Install guide for **Wise Memory Optimizer** full version on Windows PC (setup notes from release page).
 ## What you get
 
 - Core Wise Memory Optimizer features on Windows desktop
